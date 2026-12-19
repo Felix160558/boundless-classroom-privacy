@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07131f">
+<title>伸出手，触摸微观世界。 · Boundless Classroom</title>
+<meta name="description" content="在 Boundless Classroom，用双手拿起、旋转、放大眼前的三维分子模型，让平面的化学式有了空间和深度。">
+<meta property="og:title" content="Boundless Classroom · 伸出手，触摸微观世界。">
+<meta property="og:image" content="https://felix160558.github.io/boundless-classroom-privacy/about/wing.jpg">
+<link rel="icon" href="front.png">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f8f4eb;--navy:#06101d;--gold:#e7cb95;--serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",serif}
+body{margin:0;color:var(--paper);background:var(--navy);font:16px/1.9 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
+h1,h2,p,figure{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:6px}
+.wrap{width:min(85%,1290px);margin:auto}
+.hero{isolation:isolate;position:relative;display:grid;min-height:clamp(610px,54vw,940px);grid-template-rows:auto 1fr auto;background:linear-gradient(145deg,#10313a,#061321 40%,#040b16);overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1}
+.hero:before{left:14%;background:url(wing.jpg) center center/cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 31%)}
+.hero:after{background:linear-gradient(0deg,var(--navy),transparent 21%),linear-gradient(90deg,#03111c66,transparent 58%)}
+nav,footer .wrap,.base,.brand{display:flex;align-items:center;justify-content:space-between}
+nav{padding-top:33px;font-size:14px;letter-spacing:.13em}
+.brand{font:normal 23px Georgia,serif;letter-spacing:.01em;gap:12px}
+.brand img{width:61px;margin:-11px -10px -11px -13px}
+.copy{padding-block:70px}
+h1{font:500 clamp(45px,4.7vw,80px)/1.4 var(--serif);letter-spacing:.045em}
+h1 span{display:block}
+.copy p{margin-top:25px;color:#d5e4e8;letter-spacing:.05em;max-width:24em;font-size:clamp(16px,1.22vw,20px)}
+.base{padding-bottom:35px;font-size:13px;color:#c0cfd6;letter-spacing:.1em}
+.base a{display:flex;gap:16px;align-items:center;color:var(--gold)}
+.base a:before{content:"↓";font:22px Georgia,serif;border:1px solid #dac49c70;border-radius:50%;width:39px;line-height:39px;text-align:center}
+.story{padding:clamp(54px,8vw,125px) 0;background:var(--paper);color:#132932}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+h2{font:500 clamp(30px,2.8vw,46px)/1.6 var(--serif);letter-spacing:.04em}
+.story p{max-width:31em;margin-top:1.5em;line-height:2.04;letter-spacing:.025em;color:#334a53}
+.story img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+figcaption{font:14px/1.6 var(--serif);padding-top:14px;color:#665840;letter-spacing:.14em}
+.story .thanks{font:500 21px/1.6 var(--serif);color:#895721}
+.end{padding:85px 0;text-align:center;background:radial-gradient(ellipse at 50% 120%,#123441,transparent 71%)}
+.end img{width:72px}
+.end p{font:normal clamp(23px,2.3vw,38px)/1.7 var(--serif);letter-spacing:.08em}
+footer .wrap{padding:25px 0 32px;color:#bac7ce;gap:20px;font-size:13px}
+footer a{white-space:nowrap}
+@media(max-width:850px){
+.story .wrap{grid-template-columns:1fr;gap:38px;max-width:590px}
+.story p{max-width:none}.hero:before{left:18%;background-position:49% center}
+.copy p{max-width:19em}
+}
+@media(max-width:680px){
+nav{padding-top:22px;font-size:12px}.brand{font-size:18px;gap:7px}.brand img{width:52px}
+.hero{min-height:0;display:block;background:linear-gradient(147deg,#11343d,#060f1d 52%)}
+.hero:before{inset:auto 0 0;height:90vw;max-height:490px;background-position:55% center;mask-image:linear-gradient(transparent,#000 20%)}
+.hero:after{background:linear-gradient(0deg,var(--navy),transparent 13%)}
+.copy{padding:54px 0 min(72vw,390px)}h1{font-size:clamp(33px,9.1vw,53px)}
+.copy p{font-size:15px;margin-top:17px;max-width:22em}.base{padding-bottom:18px;font-size:11px;letter-spacing:.03em}.base a{gap:8px}
+.base a:before{width:30px;line-height:30px;font-size:18px}
+.end{padding:52px 0}.end span{display:block}.end p{font-size:25px}
+footer .wrap{font-size:12px}.story .thanks{font-size:19px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" aria-label="指尖蝶影">
+<nav class="wrap"><div class="brand" lang="en"><img src="front.png" alt="">Boundless Classroom</div><a href="#about">关于我们</a></nav>
+<div class="wrap copy"><h1>伸出手，<span>触摸微观世界。</span></h1>
+<p>把看不见的结构，带到眼前。<br>双手轻轻拉开，分子模型随之放大。<br>转动手腕，从另一个角度看它。</p></div>
+<div class="wrap base"><a href="#about">我们的初衷</a><span>PICO Space Pro　·　纯手势体验</span></div>
+</section>
+<section id="about" class="story"><div class="wrap">
+<article>
+<h2>我们相信，<br>每个人都应该有机会<br>亲手探索世界。</h2>
+<p>课本上的两条线，到了空间里，会是什么样子？在 Boundless Classroom，你可以免费走进猫老师的教室，把两个分子模型放在一起，转一转，自己找到答案。</p>
+<p>我们希望，获得知识的机会尽可能平等。未来，你可以选购一件喜欢的衣服、一本能事先翻看的主题卡册，或是一间属于自己的太空舱。</p>
+<p>每一份支持，都能帮助我们邀请更多老师、艺术家和开发者，一起创造下一间教室，让更多人走进这个世界。</p>
+<p class="thanks">感谢你，让美与知识得以延续。</p>
+</article>
+<figure><img src="lake.jpg" width="1424" height="801" style="height:auto;aspect-ratio:16/9" alt="翻开的书页化作月下湖面，两尾金色的鱼在水中游动"><figcaption>《游光》　归木 · 书中世界</figcaption></figure>
+</div></section>
+<section class="end" aria-label="创作理念"><img src="front.png" alt=""><p>先创造美，<span>再赋予生命，</span><span>最后赋予智能。</span></p></section>
+</main>
+<footer><div class="wrap"><span>Boundless Classroom 3.1 免费提供，付费内容尚在规划中。</span><a href="../">隐私政策 ↗</a></div></footer>
+</body>
+</html>
